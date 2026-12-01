@@ -12,6 +12,15 @@
 
 ---
 
+## In English
+
+End-to-end analysis of the Brazilian financial system using the Central Bank's IF.data report (June 2026, 1,622 institutions), built in four tools whose numbers are cross-checked against each other: Excel, PostgreSQL, Power BI and Python.
+
+- **Concentration:** commercial and multiple banks (segment b1) are 7.2% of institutions and hold 73.3% of total assets; the 5 largest institutions hold 52.1% (58.0% by prudential conglomerate).
+- **Averages mislead:** the simple average ROE (0.8% in the half-year) hides an aggregate ROE of 7.52% on BRL 19.5 trillion in assets.
+- **"No branches" does not mean digital:** the 756 institutions with zero branches are credit cooperatives, not digital banks.
+- The Python part includes inferential statistics (confidence intervals, Welch's t-test, bootstrap).
+
 ## Sobre este portfólio
 
 Trabalhei mais de dez anos com Comunicação e Storytelling antes de ir para a área de dados. Nesse tempo vi muito número bom ser ignorado porque ninguém conseguia dizer o que ele significava. Hoje, utilizando as técnicas em análise de dados, a parte de que mais gosto continua sendo pensar em como comunicar (e mostrar) os números para que virem decisões de negócio.
